@@ -1,0 +1,6 @@
+*.csv
+*.keras
+*.pkl
+*.task
+data/
+.vscode/
